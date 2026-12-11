@@ -26,7 +26,7 @@ export const profile = {
   ] as const,
   email: "jpss2004@icloud.com",
   github: "https://github.com/jpss2004-bot",
-  linkedin: "https://ca.linkedin.com/in/jose-pablo-samano-suarez",
+  linkedin: "https://www.linkedin.com/in/jose-pablo-samano-suarez-717349291/",
   resume: { en: "/resume/jp-samano-resume-en.pdf", es: "/resume/jp-samano-resume-es.pdf" } as L<string>,
   portrait: "/jp-samano-dark.jpg",
 };
