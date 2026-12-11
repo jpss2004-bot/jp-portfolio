@@ -6,7 +6,7 @@ const en = {
   resume: "Résumé",
   identity:
     "Software developer at LegalShelf and Research Assistant at Acadia’s AIoT Research Hub. Studying Computer Science at Acadia University, graduating in 2027.",
-  availability: "Open to internships and co-op now, full-time from May 2027. Canadian study permit, co-op eligible. Nova Scotia and Mexico City.",
+  availability: "Open to internships and co-op now, full-time from May 2028. Canadian study permit, co-op eligible. Nova Scotia and Mexico City.",
   links: { resume: "Résumé (PDF)", email: "Email", linkedin: "LinkedIn", github: "GitHub" },
   work: {
     heading: "Selected work",
@@ -39,7 +39,7 @@ const en = {
       { label: "Languages", value: "Spanish (native), English (C2), French (A2)" },
       { label: "Based in", value: "Wolfville, Nova Scotia · Mexico City" },
       { label: "Work authorization", value: "Canadian study permit, co-op eligible · Mexican citizen" },
-      { label: "Availability", value: "Internships and co-op now · full-time from May 2027" },
+      { label: "Availability", value: "Internships and co-op now · full-time from May 2028" },
     ],
   },
   contact: {
@@ -83,7 +83,7 @@ const es: Dict = {
   resume: "CV",
   identity:
     "Desarrollador de software en LegalShelf y asistente de investigación en el AIoT Research Hub de Acadia. Estudio Ciencias de la Computación en Acadia University y me gradúo en 2027.",
-  availability: "Disponible para prácticas y co-op desde ahora, tiempo completo desde mayo de 2027. Permiso de estudio canadiense con elegibilidad para co-op. Nueva Escocia y Ciudad de México.",
+  availability: "Disponible para prácticas y co-op desde ahora, tiempo completo desde mayo de 2028. Permiso de estudio canadiense con elegibilidad para co-op. Nueva Escocia y Ciudad de México.",
   links: { resume: "CV (PDF)", email: "Correo", linkedin: "LinkedIn", github: "GitHub" },
   work: {
     heading: "Trabajo seleccionado",
@@ -116,7 +116,7 @@ const es: Dict = {
       { label: "Idiomas", value: "Español (nativo), inglés (C2), francés (A2)" },
       { label: "Ubicación", value: "Wolfville, Nueva Escocia · Ciudad de México" },
       { label: "Permiso de trabajo", value: "Permiso de estudio canadiense con elegibilidad para co-op · ciudadano mexicano" },
-      { label: "Disponibilidad", value: "Prácticas y co-op desde ahora · tiempo completo desde mayo de 2027" },
+      { label: "Disponibilidad", value: "Prácticas y co-op desde ahora · tiempo completo desde mayo de 2028" },
     ],
   },
   contact: {
