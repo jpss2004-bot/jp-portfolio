@@ -1174,4 +1174,4 @@ export const systems: Record<string, SystemMap> = {
 export const systemSlugs = caseOrder().map((p) => p.slug).filter((slug) => systems[slug]);
 
 /** Case pages that open on the product stage (product view, architecture tab, motion backdrop). */
-export const stagedProjects = new Set(["checkwise", "flaregrain", "neyvu", "verifaid", "document-pipelines", "la-red-de-casa", "band-of-brothers", "cotejo", "pos-geocoder"]);
+export const stagedProjects = new Set(["checkwise", "madewise", "flaregrain", "neyvu", "verifaid", "document-pipelines", "la-red-de-casa", "band-of-brothers", "cotejo", "pos-geocoder"]);

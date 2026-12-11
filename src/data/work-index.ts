@@ -15,7 +15,8 @@ export const categoryLabels: Record<Category, { en: string; es: string }> = {
 };
 
 const categories: Record<string, Category> = {
-  checkwise: "featured", flaregrain: "featured", neyvu: "featured",
+  checkwise: "featured", madewise: "featured", neyvu: "featured",
+  flaregrain: "webapp",
   verifaid: "product", "document-pipelines": "product",
   "legalshelf-mx": "website", "red-360": "website",
   savr: "webapp", "band-of-brothers": "webapp", "la-red-de-casa": "webapp", "family-phrase-game": "webapp",

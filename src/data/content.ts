@@ -1,6 +1,7 @@
 import type { Locale } from "./i18n";
 import { neyvu } from "./neyvu";
 import { flaregrain } from "./flaregrain";
+import { madewise } from "./madewise";
 import { additionalCases } from "./additional-cases";
 import { moreCases } from "./more-cases";
 
@@ -225,6 +226,7 @@ export const featured: Project[] = [
     },
   },
   flaregrain,
+  madewise,
   neyvu,
   {
     slug: "verifaid",
@@ -712,7 +714,7 @@ export const method: { title: L<string>; body: L<string> }[] = [
   { title: { en: "Ship", es: "Publicar" }, body: { en: "I review and authorize the merge. The main branch deploys to production.", es: "Reviso y autorizo la fusión. La rama principal se publica a producción." } },
 ];
 
-export const primaryProjects = ["checkwise", "flaregrain", "neyvu"].map((slug) => featured.find((p) => p.slug === slug)!);
+export const primaryProjects = ["checkwise", "madewise", "neyvu"].map((slug) => featured.find((p) => p.slug === slug)!);
 export const supportingProjects = featured.filter((p) => !primaryProjects.includes(p));
 
 export const allCaseSlugs = [...featured, ...shippedCases].map((p) => p.slug);

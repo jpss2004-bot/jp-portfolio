@@ -249,7 +249,7 @@ def main():
     vocabulary = {n["@id"]: n for n in json.loads(raw)["@graph"]}
     files = sorted(p for p in (ROOT / ".next/server/app").rglob("*.html") if re.match(r"(?:en|es)(?:/projects/|/journal(?:/|\.html)|\.html)", str(p.relative_to(ROOT / ".next/server/app"))))
     system_maps = len(re.findall(r'^  "?[a-z0-9-]+"?: \{$', (ROOT / "src/data/systems.ts").read_text(), re.M))
-    expected_count = 32 + 2 * system_maps + (2 + sum(len(entry_locales(e)) for e in published_entries()) if published_entries() else 0)
+    expected_count = 34 + 2 * system_maps + (2 + sum(len(entry_locales(e)) for e in published_entries()) if published_entries() else 0)
     assert len(files) == expected_count, f"Expected {expected_count} localized pages, found {len(files)}"
 
     def check(path):

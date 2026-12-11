@@ -5,6 +5,7 @@ import styles from "./Work.module.css";
 
 /* Drawn marks for projects without their own artwork, in the same line style as Verifaid and Flaregrain. */
 const drawnMarks: Record<string, string[]> = {
+  madewise: ["M32 10a11 11 0 1 0 0 22a11 11 0 1 0 0-22", "M8 44c6-5 10-5 16 0s10 5 16 0s10-5 16 0", "M14 54h36"],
   "document-pipelines": ["M12 8h22l8 8v26H12Z", "M34 8v8h8", "M20 52h28V24", "M18 24h14", "M18 32h10"],
   cotejo: ["M6 12h20v40H6Z", "M38 12h20v40H38Z", "M12 22h8", "M12 30h8", "M44 22h8", "M44 30h8", "M26 30h12", "M22 44l4 4 8-8"],
   "pos-geocoder": ["M32 58s18-15 18-30a18 18 0 0 0-36 0c0 15 18 30 18 30Z", "M25 20h14v14H25Z", "M29 27h6"],
@@ -58,6 +59,7 @@ export function TechnologyIcon({ name }: { name: string }) {
 
 const stacks: Record<string, [string, string][]> = {
   checkwise: [["nextdotjs", "Next.js"], ["python", "Python"], ["fastapi", "FastAPI"], ["postgresql", "PostgreSQL"], ["react", "React"]],
+  madewise: [["external", "WebGL site"], ["search", "Audit scanner"], ["vercel", "Vercel"], ["python", "Python"], ["review", "Team portal"]],
   flaregrain: [["python", "Python"], ["queue", "BM25"], ["desktop", "Ollama"], ["review", "Rule checker"], ["vercel", "Vercel"], ["github", "GitHub"]],
   neyvu: [["nextdotjs", "Next.js"], ["typescript", "TypeScript"], ["postgresql", "PostgreSQL"], ["python", "Python"], ["render", "Render"]],
   verifaid: [["python", "Python"], ["fastapi", "FastAPI"], ["postgresql", "PostgreSQL"], ["nextdotjs", "Next.js"], ["react", "React"]],
