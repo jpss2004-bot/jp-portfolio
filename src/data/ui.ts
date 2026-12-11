@@ -5,7 +5,7 @@ const en = {
   nav: { work: "Work", build: "How I build", summer: "Summer 2026", about: "About" },
   resume: "Résumé",
   identity:
-    "Software developer at LegalShelf and Research Assistant at Acadia’s AIoT Research Hub. Studying Computer Science at Acadia University, graduating in 2027.",
+    "Software developer at LegalShelf and Research Assistant at Acadia’s AIoT Research Hub. Studying Computer Science at Acadia University, graduating in 2028.",
   availability: "Open to internships and co-op now, full-time from May 2028. Canadian study permit, co-op eligible. Nova Scotia and Mexico City.",
   links: { resume: "Résumé (PDF)", email: "Email", linkedin: "LinkedIn", github: "GitHub" },
   work: {
@@ -35,7 +35,7 @@ const en = {
       "At Trinity College School, my high school, I captained the football team for two years, earned back-to-back Lineman of the Year awards and received the Leadership Award in my final year.",
     ],
     facts: [
-      { label: "Education", value: "B.Sc. Computer Science, Acadia University, 2027" },
+      { label: "Education", value: "B.Sc. Computer Science, Acadia University, 2028" },
       { label: "Languages", value: "Spanish (native), English (C2), French (A2)" },
       { label: "Based in", value: "Wolfville, Nova Scotia · Mexico City" },
       { label: "Work authorization", value: "Canadian study permit, co-op eligible · Mexican citizen" },
@@ -82,7 +82,7 @@ const es: Dict = {
   nav: { work: "Trabajo", build: "Cómo construyo", summer: "Verano 2026", about: "Sobre mí" },
   resume: "CV",
   identity:
-    "Desarrollador de software en LegalShelf y asistente de investigación en el AIoT Research Hub de Acadia. Estudio Ciencias de la Computación en Acadia University y me gradúo en 2027.",
+    "Desarrollador de software en LegalShelf y asistente de investigación en el AIoT Research Hub de Acadia. Estudio Ciencias de la Computación en Acadia University y me gradúo en 2028.",
   availability: "Disponible para prácticas y co-op desde ahora, tiempo completo desde mayo de 2028. Permiso de estudio canadiense con elegibilidad para co-op. Nueva Escocia y Ciudad de México.",
   links: { resume: "CV (PDF)", email: "Correo", linkedin: "LinkedIn", github: "GitHub" },
   work: {
@@ -112,7 +112,7 @@ const es: Dict = {
       "En Trinity College School, donde cursé la preparatoria, fui capitán de fútbol americano durante dos años, recibí el premio Lineman of the Year en años consecutivos y el Leadership Award en mi último año.",
     ],
     facts: [
-      { label: "Estudios", value: "Licenciatura en Ciencias de la Computación, Acadia University, 2027" },
+      { label: "Estudios", value: "Licenciatura en Ciencias de la Computación, Acadia University, 2028" },
       { label: "Idiomas", value: "Español (nativo), inglés (C2), francés (A2)" },
       { label: "Ubicación", value: "Wolfville, Nueva Escocia · Ciudad de México" },
       { label: "Permiso de trabajo", value: "Permiso de estudio canadiense con elegibilidad para co-op · ciudadano mexicano" },
