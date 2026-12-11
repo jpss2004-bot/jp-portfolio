@@ -51,3 +51,5 @@ The owner confirmed Trinity College School was his high school: football captain
 - Replaced Flaregrain with Madewise as a selected project in both languages, at the owner's request. Flaregrain stays on the site under More work with its case page and journal post; the NASA Space Apps team-lead line is no longer on the résumé.
 - Madewise figures (6,833 venues, team of three, first client build live) come from the Madewise repository and its handoff notes of 10 December 2026. The client is described, not named, and no prices, revenue or results are stated: those are Madewise's own rules. `build.py` now requires "Madewise" instead of "Flaregrain".
 - Corrected the LinkedIn address to the profile ending in `-717349291`.
+
+- 10 December 2026: graduation corrected to May 2028 on the site and both résumés, confirmed by the owner.

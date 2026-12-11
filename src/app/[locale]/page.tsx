@@ -28,12 +28,12 @@ const meta: Record<Locale, { title: string; description: string }> = {
   en: {
     title: "José Pablo Sámano Suárez · Software developer",
     description:
-      "Software developer at LegalShelf and Research Assistant at Acadia AIoT Research Hub. Computer Science at Acadia University, graduating 2027. Selected work in compliance, document AI and legal systems.",
+      "Software developer at LegalShelf and Research Assistant at Acadia AIoT Research Hub. Computer Science at Acadia University, graduating 2028. Selected work in compliance, document AI and legal systems.",
   },
   es: {
     title: "José Pablo Sámano Suárez · Desarrollador de software",
     description:
-      "Desarrollador de software en LegalShelf y asistente de investigación en Acadia AIoT Research Hub. Ciencias de la Computación en Acadia University, generación 2027. Trabajo en cumplimiento, IA documental y sistemas legales.",
+      "Desarrollador de software en LegalShelf y asistente de investigación en Acadia AIoT Research Hub. Ciencias de la Computación en Acadia University, generación 2028. Trabajo en cumplimiento, IA documental y sistemas legales.",
   },
 };
 
@@ -95,7 +95,7 @@ export default async function Home({ params }: Props) {
             <li style={{ "--tone": "#00558a" } as CSSProperties}><span>{es ? "Desarrollador de software" : "Software Developer"}</span><b className="context-logo"><OrgLogo org="legalshelf" /></b><i>{es ? "may 2026 – presente" : "May 2026 – present"}</i></li>
             <li style={{ "--tone": "#113e74" } as CSSProperties}><span>{es ? "Asistente de investigación" : "Research Assistant"}</span><b className="context-logo"><OrgLogo org="acadia" decorative /><em>AIoT Research Hub</em></b><i>{es ? "sep 2026 – presente" : "Sep 2026 – present"}</i></li>
             <li style={{ "--tone": "#c8452c" } as CSSProperties}><span>{es ? "Fundador" : "Founder"}</span><b className="context-logo context-text"><span className="context-mark"><ProjectMark slug="madewise" /></span>Madewise</b><i>{es ? "dic 2026 – presente" : "Dec 2026 – present"}</i></li>
-            <li style={{ "--tone": "#113e74" } as CSSProperties}><span>{es ? "Ciencias de la Computación" : "B.Sc. Computer Science"}</span><b className="context-logo"><OrgLogo org="acadia" /></b><i>{es ? "Generación 2027" : "Class of 2027"}</i></li>
+            <li style={{ "--tone": "#113e74" } as CSSProperties}><span>{es ? "Ciencias de la Computación" : "B.Sc. Computer Science"}</span><b className="context-logo"><OrgLogo org="acadia" /></b><i>{es ? "Generación 2028" : "Class of 2028"}</i></li>
           </ul>
         </section>
 
