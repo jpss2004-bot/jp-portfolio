@@ -14,6 +14,7 @@ export type ProjectVisual = { tone: string; mark: Mark; shot?: Shot; mock?: Mock
 
 export const visuals: Record<string, ProjectVisual> = {
   checkwise: { tone: "#0b7a72", mark: { kind: "project", slug: "checkwise" }, shot: { src: "/projects/checkwise/client-dashboard.webp", width: 1600, height: 900, label: "checkwise.com.mx" } },
+  madewise: { tone: "#c8452c", mark: { kind: "project", slug: "madewise" }, shot: { src: "/projects/madewise/home.webp", width: 1600, height: 900, label: "madewise.ca" } },
   flaregrain: { tone: "#e0703f", mark: { kind: "project", slug: "flaregrain" }, shot: { src: "/projects/flaregrain/ask.webp", width: 1920, height: 1200, label: "flaregrain-submission.vercel.app" } },
   neyvu: { tone: "#5468d4", mark: { kind: "project", slug: "neyvu" }, shot: { src: "/projects/neyvu/answer.png", width: 1280, height: 800, label: "Neyvu · demo course" } },
   verifaid: { tone: "#7958ba", mark: { kind: "project", slug: "verifaid" }, mock: "verifaid", owner: "LegalShelf" },
@@ -34,4 +35,4 @@ export const fallbackVisual = (name: string): ProjectVisual => ({ tone: "oklch(0
 export const visualFor = (key: string, name: string) => visuals[key] ?? fallbackVisual(name);
 
 /* Organisation colours used outside the project list. */
-export const orgTones = { legalshelf: "#00558a", acadia: "#113e74", flaregrain: "#e0703f", coral: "oklch(0.62 0.155 38)", journal: "#258c8b" };
+export const orgTones = { legalshelf: "#00558a", acadia: "#113e74", flaregrain: "#e0703f", madewise: "#c8452c", coral: "oklch(0.62 0.155 38)", journal: "#258c8b" };

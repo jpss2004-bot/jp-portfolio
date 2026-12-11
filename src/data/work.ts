@@ -44,6 +44,17 @@ export const workStories: Record<string, WorkStory> = {
       { name: { en: "Trace", es: "Trazabilidad" }, technology: "Audit trail", detail: { en: "The result remains attached to the evidence, period, decision and responsible person, rather than becoming another isolated spreadsheet.", es: "El resultado conserva su evidencia, periodo, decisión y responsable, en lugar de convertirse en otra hoja aislada." } },
     ],
   },
+  madewise: {
+    headline: { en: "One service for a local business. One set of numbers.", es: "Un solo servicio para un negocio local. Un solo conjunto de números." },
+    ownership: { en: "Founded the company. I design and build the site, the free audit, the scanner and the team portal, and lead a team of three.", es: "Fundé la empresa. Diseño y construyo el sitio, la auditoría gratuita, el escáner y el portal del equipo, y lidero un equipo de tres." },
+    decision: { en: "Open with a free audit of the owner's own website, so the first conversation starts from their evidence and not from a pitch.", es: "Empezar con una auditoría gratuita del sitio del dueño, para que la primera conversación parta de su evidencia y no de un discurso de venta." },
+    steps: [
+      { name: { en: "Find", es: "Encontrar" }, technology: "Scanner", detail: { en: "A list of 6,833 Nova Scotia venues by kind of place, with a crawl and scoring for each site.", es: "Una lista de 6,833 negocios de Nueva Escocia por tipo de lugar, con rastreo y calificación de cada sitio." } },
+      { name: { en: "Audit", es: "Auditar" }, technology: "Vercel Functions", detail: { en: "Any website address is opened the way a guest's phone would. The owner sees a score and the first three problems; the full report arrives by email.", es: "Cualquier dirección web se abre como lo haría el teléfono de un cliente. El dueño ve una calificación y los tres primeros problemas; el reporte completo llega por correo." } },
+      { name: { en: "Follow up", es: "Dar seguimiento" }, technology: "Team portal", detail: { en: "Contact requests and assigned venues land in a private portal. Venues are assigned, never claimed.", es: "Las solicitudes de contacto y los negocios asignados llegan a un portal privado. Los negocios se asignan, nunca se reclaman." } },
+      { name: { en: "Build", es: "Construir" }, technology: "Custom site + shared engine", detail: { en: "Each client gets a hand-designed site on shared parts for ordering, the staff inbox and reporting. The first build is live for a Wolfville restaurant.", es: "Cada cliente recibe un sitio diseñado a mano sobre partes compartidas para pedidos, la bandeja del personal y los reportes. El primer proyecto está en línea para un restaurante de Wolfville." } },
+    ],
+  },
   flaregrain: {
     annotations: [
       { x: 40, y: 16.5, text: { en: "A plain-language question starts the run.", es: "Una pregunta en lenguaje sencillo inicia el proceso." } },

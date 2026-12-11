@@ -45,3 +45,9 @@ The owner confirmed Trinity College School was his high school: football captain
 
 - Added Flaregrain (NASA Space Apps Halifax, 14–15 November 2026) as a selected project in both languages: team lead of four, 48-hour build, 24 NASA investigations, cited answers and a rule-based checker. Figures come from the team's submission page and the repository's ENGINEERING.md. No award is claimed.
 - To keep one Letter page, Verifaid is one bullet, the second Neyvu bullet is shorter, and Flaregrain has no separate stack line. `build.py` now also requires "Flaregrain".
+
+## Content refresh — 10 December 2026
+
+- Replaced Flaregrain with Madewise as a selected project in both languages, at the owner's request. Flaregrain stays on the site under More work with its case page and journal post; the NASA Space Apps team-lead line is no longer on the résumé.
+- Madewise figures (6,833 venues, team of three, first client build live) come from the Madewise repository and its handoff notes of 10 December 2026. The client is described, not named, and no prices, revenue or results are stated: those are Madewise's own rules. `build.py` now requires "Madewise" instead of "Flaregrain".
+- Corrected the LinkedIn address to the profile ending in `-717349291`.
