@@ -46,7 +46,7 @@ export const workStories: Record<string, WorkStory> = {
   },
   madewise: {
     headline: { en: "One service for a local business. One set of numbers.", es: "Un solo servicio para un negocio local. Un solo conjunto de números." },
-    ownership: { en: "Founded the company. I design and build the site, the free audit, the scanner and the team portal, and lead a team of three.", es: "Fundé la empresa. Diseño y construyo el sitio, la auditoría gratuita, el escáner y el portal del equipo, y lidero un equipo de tres." },
+    ownership: { en: "Founder. I design and build the site, the free audit, the scanner and the team portal, and lead a team of three.", es: "Fundador. Diseño y construyo el sitio, la auditoría gratuita, el escáner y el portal del equipo, y lidero un equipo de tres." },
     decision: { en: "Open with a free audit of the owner's own website, so the first conversation starts from their evidence and not from a pitch.", es: "Empezar con una auditoría gratuita del sitio del dueño, para que la primera conversación parta de su evidencia y no de un discurso de venta." },
     steps: [
       { name: { en: "Find", es: "Encontrar" }, technology: "Scanner", detail: { en: "A list of 6,833 Nova Scotia venues by kind of place, with a crawl and scoring for each site.", es: "Una lista de 6,833 negocios de Nueva Escocia por tipo de lugar, con rastreo y calificación de cada sitio." } },

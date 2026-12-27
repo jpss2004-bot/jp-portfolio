@@ -66,7 +66,7 @@ export function SelectedWork({ locale }: { locale: Locale }) {
             </dl>
             <p className={chooser.links}>
               <Link className={chooser.cta} href={href}>{es ? "Ver el caso completo" : "Read the full case study"} <span aria-hidden="true">→</span></Link>
-              {live ? <a href={project.slug === "neyvu" ? live.href.replace("lang=en", `lang=${locale}`) : live.href} target="_blank" rel="noreferrer">{pick(live.label, locale)} <span aria-hidden="true">↗</span></a> : null}
+              {live ? <a href={live.href} target="_blank" rel="noreferrer">{pick(live.label, locale)} <span aria-hidden="true">↗</span></a> : null}
             </p>
           </div>
         </div>
