@@ -53,3 +53,10 @@ The owner confirmed Trinity College School was his high school: football captain
 - Corrected the LinkedIn address to the profile ending in `-717349291`.
 
 - 10 December 2026: graduation corrected to May 2028 on the site and both résumés, confirmed by the owner.
+
+## Content refresh — 27 December 2026
+
+- LegalShelf is contract work, confirmed by the owner: full-time May to August 2026, on contract since September 2026. He built CheckWise and Verifaid, redesigned the LegalShelf website and maintains all three. The site and both résumés use the same facts. "Lead developer, LegalShelf" on the case pages stays, because it says who built the product.
+- Neyvu: founder, and resident founder in Volta's AI Residency in Halifax since December 2026. The link is https://neyvu.app.
+- Madewise is described as custom systems for local businesses, with JP as its founder.
+- Availability says "internships", in both languages.
