@@ -5,7 +5,7 @@ const en = {
   nav: { work: "Work", build: "How I build", summer: "Summer 2026", about: "About" },
   resume: "Résumé",
   identity:
-    "Software developer at LegalShelf and Research Assistant at Acadia’s AIoT Research Hub. Studying Computer Science at Acadia University, graduating in 2028.",
+    "Software developer on contract with LegalShelf and Research Assistant at Acadia’s AIoT Research Hub. Studying Computer Science at Acadia University, graduating in 2028.",
   availability: "Open to internships and co-op now, full-time from May 2028. Canadian study permit, co-op eligible. Nova Scotia and Mexico City.",
   links: { resume: "Résumé (PDF)", email: "Email", linkedin: "LinkedIn", github: "GitHub" },
   work: {
@@ -31,7 +31,7 @@ const en = {
     heading: "About",
     body: [
       "I grew up in Mexico City and study Computer Science at Acadia University in Nova Scotia. I like problems where software has to be exactly right: compliance, legal documents, clinical queues.",
-      "At LegalShelf I lead development of CheckWise and Verifaid, build document pipelines, and work on the platform’s next AI capabilities. At Acadia’s AIoT Research Hub I lead frontend, UX and visual design. Neyvu is my independent course-aware AI product, now onboarding pilot users.",
+      "For LegalShelf I built CheckWise and Verifaid, and I maintain them by contract. At Acadia’s AIoT Research Hub I lead frontend, UX and visual design. Neyvu is my independent course-aware AI product, now onboarding pilot users.",
       "At Trinity College School, my high school, I captained the football team for two years, earned back-to-back Lineman of the Year awards and received the Leadership Award in my final year.",
     ],
     facts: [
@@ -82,7 +82,7 @@ const es: Dict = {
   nav: { work: "Trabajo", build: "Cómo construyo", summer: "Verano 2026", about: "Sobre mí" },
   resume: "CV",
   identity:
-    "Desarrollador de software en LegalShelf y asistente de investigación en el AIoT Research Hub de Acadia. Estudio Ciencias de la Computación en Acadia University y me gradúo en 2028.",
+    "Desarrollador de software por contrato en LegalShelf y asistente de investigación en el AIoT Research Hub de Acadia. Estudio Ciencias de la Computación en Acadia University y me gradúo en 2028.",
   availability: "Disponible para prácticas y co-op desde ahora, tiempo completo desde mayo de 2028. Permiso de estudio canadiense con elegibilidad para co-op. Nueva Escocia y Ciudad de México.",
   links: { resume: "CV (PDF)", email: "Correo", linkedin: "LinkedIn", github: "GitHub" },
   work: {
@@ -108,7 +108,7 @@ const es: Dict = {
     heading: "Sobre mí",
     body: [
       "Crecí en la Ciudad de México y estudio Ciencias de la Computación en Acadia University, en Nueva Escocia. Me gustan los problemas donde el software tiene que ser exacto: cumplimiento, documentos legales, filas clínicas.",
-      "En LegalShelf dirijo el desarrollo de CheckWise y Verifaid, construyo pipelines documentales y trabajo en las siguientes capacidades de IA de la plataforma. En el AIoT Research Hub de Acadia lidero frontend, UX y diseño visual. Neyvu es mi producto independiente de IA para cursos, ahora incorporando usuarios al piloto.",
+      "Para LegalShelf construí CheckWise y Verifaid, y les doy mantenimiento por contrato. En el AIoT Research Hub de Acadia lidero frontend, UX y diseño visual. Neyvu es mi producto independiente de IA para cursos, ahora incorporando usuarios al piloto.",
       "En Trinity College School, donde cursé la preparatoria, fui capitán de fútbol americano durante dos años, recibí el premio Lineman of the Year en años consecutivos y el Leadership Award en mi último año.",
     ],
     facts: [
